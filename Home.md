@@ -30,9 +30,6 @@ class Duplicate
 		{
 			System.out.println("z is greater than x and y:");
 		}
-		else
-		{
-			System.out.println("no less ");
-		}
+		
 	}
 }
